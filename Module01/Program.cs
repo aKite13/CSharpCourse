@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        //Homework.Task06.Run();
+        Homework.Task08.Run();
     }
 }
